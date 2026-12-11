@@ -14,7 +14,7 @@ I am a Computer Engineering undergraduate at SRM Institute of Science and Techno
 ### Core Focus Areas
 - **Unsupervised Representation Learning & Clustering**: Empirical evaluation of clustering algorithms (K-Means, Gaussian Mixture Models with Expectation-Maximization), dimensionality reduction (PCA, Factor Analysis), and hierarchical Ward trees under artist-disjoint validation schemes.
 - **Multilingual & Voice-Enabled Systems**: Research prototypes implementing Indic Unicode NFC normalization, voice-based incident logging with Whisper speech-to-text, and structured emergency handovers aligned with UN SDG 8.
-- **Retrieval-Augmented Generation (RAG)**: Document chunking strategies, dense embedding generation, and ChromaDB vector indexing developed during vocational training at Bridge & Roof Co. (India) Ltd.
+- **Retrieval-Augmented Generation (RAG)**: Document chunking strategies, dense embedding generation, and ChromaDB vector indexing developed during internship at Bridge & Roof Co. (India) Ltd.
 - **Empirical Rigor & Systems Resilience**: Strong emphasis on test-driven verification, reproducible execution guides, deterministic seeding, and resilient backend architectures with atomic transactions.
 
 ---
